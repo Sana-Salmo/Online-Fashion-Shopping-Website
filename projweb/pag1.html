@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+
+    <title>Online Store - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-row {
+            margin-top: 80px;
+        }
+
+        .navbar {
+            margin-bottom: 50px;
+            border-radius: 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .jumbotron {
+            margin-bottom: 0;
+            background-color: #e7e6e6;
+            color: #101010;
+        }
+
+        footer {
+            background-color: #f2f2f2;
+            padding: 25px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .panel-footer {
+            font-style: italic;
+            text-align: center;
+        }
+
+        .product-row {
+            margin-bottom: 30px;
+        }
+
+        .product-row .panel {
+            transition: transform 0.3s;
+        }
+
+        .product-row .panel:hover {
+            transform: scale(1.05);
+        }
+
+        .navbar {
+            margin-bottom: 50px;
+            border-radius: 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .jumbotron {
+            margin-bottom: 0;
+        }
+
+        footer {
+            background-color: #f2f2f2;
+            padding: 25px;
+
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        header nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            padding: 10px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin: 0;
+        }
+
+
+        header nav a,
+        .dropbtn {
+            padding: 15px 15px;
+            color: #fff;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: rgb(14, 13, 13);
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #b3adad;
+        }
+
+        header nav a:link,
+        header nav a:visited,
+        header nav a:active,
+        .dropbtn:link,
+        .dropbtn:visited,
+        .dropbtn:hover,
+
+        header nav a:active,
+        header nav a:focus,
+        .dropbtn:active,
+        .dropbtn:focus {
+            color: #ece9e9;
+        }
+
+        .dropbtn:active {
+            color: #a19f9f;
+        }
+
+        /*footer*/
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        body {
+            line-height: 1.5;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 1170px;
+            margin: auto;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .footer {
+            background-color: #333;
+            padding: 7% 0;
+        }
+
+        .footer-col {
+            width: 25%;
+            padding: 0 15px;
+        }
+
+        .footer-col h4 {
+            font-size: 18px;
+            color: #ffffff;
+            text-transform: capitalize;
+            margin-bottom: 35px;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .footer-col h4::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            background-color: #2c3e50;
+            height: 2px;
+            box-sizing: border-box;
+            width: 50px;
+        }
+
+        .footer-col ul li:not(:last-child) {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            font-size: 16px;
+            text-transform: capitalize;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 300;
+            color: #bbbbbb;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .footer-col ul li a:hover {
+            color: #ffffff;
+            padding-left: 8px;
+        }
+
+        .footer-col .social-links a {
+            display: inline-block;
+            height: 40px;
+            width: 40px;
+            background-color: rgba(255, 255, 255, 0.2);
+            margin: 0 10px 10px 0;
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            color: #ffffff;
+            transition: all 0.5s ease;
+        }
+
+        .footer-col .social-links a:hover {
+            color: #24262b;
+            background-color: #ffffff;
+        }
+
+
+        /*responsive*/
+        @media(max-width: 767px) {
+            .footer-col {
+                width: 50%;
+                margin-bottom: 30px;
+            }
+        }
+
+        @media(max-width: 574px) {
+            .footer-col {
+                width: 100%;
+            }
+        }
+
+
+
+        #products {
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        .product {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .product h3 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .product p {
+            color: #666666;
+            margin-bottom: 0.5rem;
+        }
+
+        .product button {
+            background: linear-gradient(to right, #11998e, #38ef7d);
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            outline: none;
+        }
+
+        .product button:hover {
+            background: linear-gradient(to right, #010c0a, #30c270);
+        }
+
+        #cart {
+            background-color: #902289;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 300px;
+        }
+
+        #cart h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        #cart-items {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .cart-item button {
+            background: linear-gradient(to right, #ff4d4f, #ff6382);
+            color: #380707;
+            border: none;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            outline: none;
+        }
+
+        .cart-item button:hover {
+            background: linear-gradient(to right, #e63c3f, #f34d6f);
+        }
+
+        .quantity {
+            display: flex;
+            align-items: center;
+        }
+
+        .quantity button {
+            background: linear-gradient(to right, #11998e, #38ef7d);
+            color: #100101;
+            border: none;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            outline: none;
+        }
+
+        .quantity button:hover {
+            background: linear-gradient(to right, #0c8976, #30c270);
+        }
+
+        .quantity input {
+            width: 40px;
+            text-align: center;
+            border: 1px solid #463095;
+            border-radius: 4px;
+            margin: 0 0.5rem;
+            padding: 4px;
+            outline: none;
+        }
+        
+    /* Style for the "Man" panel heading */
+.panel-heading-man {
+    background-color: #dedce5; /* Change this to your preferred color */
+    color: rgb(85, 35, 108); /* Text color */
+
+}
+
+.panel-heading-woman {
+    background-color: #dedce5; /* Change this to your preferred color */
+    color: rgb(85, 35, 108); /* Text color */
+}
+.panel-heading-kids {
+    background-color: #dedce5; /* Change this to your preferred color */
+    color: rgb(85, 35, 108); /* Text color */
+}
+.panel-heading-accessories {
+    background-color: #dedce5; /* Change this to your preferred color */
+    color: rgb(85, 35, 108); /* Text color */
+}
+.panel-heading-blackfriday {
+    background-color: #dedce5; /* Change this to your preferred color */
+    color: rgb(85, 35, 108); /* Text color */
+}
+.panel-heading-shoes {
+    background-color: #dedce5; /* Change this to your preferred color */
+    color: rgb(85, 35, 108); /* Text color */
+}
+
+
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#"><i>S M R</i></a>
+            </div>
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="nav navbar-nav">
+                    <li><a href="pag1.html">Home</a></li>
+                    <li>
+                        <div class="dropdown">
+                            <a href="products.html" class="dropbtn">Products ▼</a>
+                            <div class="dropdown-content">
+                                <a href="man.php">Man</a>
+                                <a href="woman.php">Woman</a>
+                                <a href="kids.php">Kids</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="wishlist.html"><span class="glyphicon glyphicon-heart"></span> Wishlist</a></li>
+                    <li><a href="acount.php"><span class="glyphicon glyphicon-user"></span> Your Account</a></li>
+                    <li><a href="cart.html"><span class="glyphicon glyphicon-shopping-cart"></span> Cart</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Product Panels Section -->
+    <div class="container">
+        <div class="row product-row">
+            <div class="col-sm-4">
+                <a href="man.php" style="text-decoration: none; color: inherit;">
+                    <div class="panel panel- panel-heading-man">
+                        <div class="panel-heading panel-heading-man">Man</div>
+                        <div class="panel-body">
+                        
+                            <img src="Manb.jpeg" class="img-responsive" style="width:100%" alt="Man">
+                        </div>
+                        <div class="panel-footer">S M R</div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4">
+                <a href="woman.php" style="text-decoration: none; color: inherit;">
+                    <div class="panel panel- panel-heading-woman">
+                        <div class="panel-heading panel-heading-woman">woman</div>
+                        <div class="panel-body">
+                            <img src="Womanb.jpeg" class="img-responsive" style="width:100%" alt="Woman">
+                        </div>
+                        <div class="panel-footer">S M R</div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4">
+                <a href="kids.php" style="text-decoration: none; color: inherit;">
+                    <div class="panel panel- panel-heading-kids">
+                        <div class="panel-heading panel-heading-kids">kids</div>
+                        <div class="panel-body">
+                            <img src="kidsb.jpeg" class="img-responsive" style="width:100%" alt="Kids">
+                        </div>
+                        <div class="panel-footer">S M R</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="row product-row">
+            <div class="col-sm-4">
+                <a href="accessories.php" style="text-decoration: none; color: inherit;">
+                    <div class="panel panel- panel-heading-accessories">
+                        <div class="panel-heading panel-heading-accessories">Accessories</div>
+                        <div class="panel-body">
+                            <img src="jewelryb.jpeg" class="img-responsive" style="width:100%" alt="Accessories">
+                        </div>
+                        <div class="panel-footer">S M R</div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4">
+                <a href="blackfriday.php" style="text-decoration: none; color: inherit;">
+                    <div class="panel panel- panel-heading-blackfriday">
+                        <div class="panel-heading panel-heading-Black Friday">Black Friday</div>
+                        <div class="panel-body">
+                            <img src="bf.jpeg" class="img-responsive" style="width:900%" alt="Black Friday">
+                        </div>
+                        <div class="panel-footer">Buy 50 mobiles and get a gift</div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4">
+                <a href="shoes.php" style="text-decoration: none; color: inherit;">
+                    <div class="panel panel- panel-heading-shoes">
+                        <div class="panel-heading panel-heading-shoes">Shoes</div>
+                        <div class="panel-body">
+                            <img src="shoesb.jpeg" class="img-responsive" style="width:100%" alt="Shoes">
+                        </div>
+                        <div class="panel-footer">S M R</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div><br><br>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col col-md-3">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="PrivacyPolicy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col col-md-3">
+                    <h4>Get Help</h4>
+                    <ul>
+                        <li><a href="InfoSMR.html">Information on SMR products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col col-md-3">
+                    <h4>Online Shop</h4>
+                    <ul>
+                        <li><a href="woman.php">Woman</a></li>
+                        <li><a href="man.php">Man</a></li>
+                        <li><a href="kids.php">Kids</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col col-md-3">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/smr.shopp?igsh=d2ZramZ1ZGxhYTEz&utm_source=qr"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

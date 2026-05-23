@@ -1,0 +1,27 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Environment / secrets
+.env
+*.env
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Local database engine files - do not upload
+*.ibd
+*.frm
+db.opt
+
+# OS cache
+__MACOSX/

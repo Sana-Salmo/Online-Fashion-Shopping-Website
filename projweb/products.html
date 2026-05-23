@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMR - Products</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #404040;
+            padding: 10px;
+            text-align: center;
+        }
+
+        header nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        #products {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-category {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .category {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+            width: 150px;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.3s;
+        }
+
+        .category img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .category p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .category:hover {
+            transform: scale(1.05);
+            border-color: #000;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>SMR</h1>
+    </header>
+
+    <section id="products">
+        <h2>THE CATEGORY</h2>
+        <div class="product-category">
+            <a href="man.html" class="category man">
+                <img src="man.jpg" alt="Man Category">
+                <p>Man</p>
+            </a>
+            <a href="woman.html" class="category woman">
+                <img src="woman.jpg" alt="Woman Category">
+                <p>Woman</p>
+            </a>
+            <a href="kids.html" class="category kids">
+                <img src="kids.jpg" alt="Kids Category">
+                <p>Kids</p>
+            </a>
+        </div>
+    </section>
+</body>
+
+</html>
