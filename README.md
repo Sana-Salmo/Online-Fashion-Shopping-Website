@@ -137,8 +137,9 @@ This project demonstrates a full-stack e-commerce website for fashion shopping. 
 
 ## Authors
 
+Sana Rahmani 
 Rama M. Zuhair Alkusair  
 Mona Albarqi  
-Sana Rahmani  
+ 
 
 Effat University – CS2111
